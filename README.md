@@ -35,7 +35,7 @@ let giangBeo = Developer(
 )
 ```
 
-> 💡 Đam mê khám phá phát triển tweak và chia sẻ kiến thức qua YouTube và Telegram.
+> 💡 Đam mê khám phá và phát triển tweak và chia sẻ kiến thức qua YouTube và Telegram.
 
 ---
 
@@ -47,7 +47,7 @@ let giangBeo = Developer(
 |:--------:|:------------:|
 | **Languages** | ![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white) ![Logos](https://img.shields.io/badge/Logos-FF2D55?style=flat-square) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | **Frameworks** | ![Theos](https://img.shields.io/badge/Theos-FF6B00?style=flat-square) ![Cydia_Substrate](https://img.shields.io/badge/Cydia_Substrate-6B8E23?style=flat-square) ![iOS](https://img.shields.io/badge/iOS_SDK-000000?style=flat-square&logo=apple&logoColor=white) |
-| **Tools** | ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white) ![Terminal](https://img.shields.io/badge/Terminal-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Tools** | ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white) ![Terminal](https://img.shields.io/badge/Terminal-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 | **Content** | ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white) ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
 </div>
