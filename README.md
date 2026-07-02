@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0a0a0f&height=180&section=header&text=GiangBeoIOS&fontSize=42&fontColor=38BDF8&animation=twinkling&fontAlignY=35&desc=Jailbreak%20%7C%20iOS%20Developer%20%7C%20Content%20Creator&descSize=16&descColor=888888" width="100%">
 
-<a href="https://github.com/GiangBeoIOS">
+<a href="https://github.com/giangbeoios">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Explore+%E2%88%99+Break+%E2%88%99+Build;iOS+Jailbreak+Enthusiast;Making+iOS+Better%2C+One+Tweak+at+a+Time" />
 </a>
 
@@ -12,7 +12,7 @@
   <a href="https://t.me/jinseios"><img src="https://img.shields.io/badge/✈️_Telegram-@jinseios-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=GiangBeoIOS&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=giangbeoios&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -57,12 +57,12 @@ let giangBeo = Developer(
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=GiangBeoIOS&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=38BDF8&icon_color=38BDF8&text_color=888888&ring_color=38BDF8" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GiangBeoIOS&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=38BDF8&text_color=888888" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=giangbeoios&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=38BDF8&icon_color=38BDF8&text_color=888888&ring_color=38BDF8" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=giangbeoios&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=38BDF8&text_color=888888" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=GiangBeoIOS&theme=tokyonight&hide_border=true&background=0a0a0f&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=888888&dates=555555" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=giangbeoios&theme=tokyonight&hide_border=true&background=0a0a0f&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=888888&dates=555555" />
 </div>
 
 ---
@@ -82,11 +82,13 @@ graph LR
 
 </div>
 
-- 🔨 **Tweak Development** — Xây dựng các tweak iOS hữu ích với Theos
-- 📦 **Repo Management** — Quản lý kho Cydia/Sileo tùy chỉnh
-- 🎬 **Tutorials** — Hướng dẫn jailbreak chi tiết trên YouTube
-- 💬 **Community** — Hỗ trợ tích cực qua nhóm Telegram
-- 🔍 **Research** — Khám phá lỗ hổng & exploit iOS mới
+| | |
+|:---|:---|
+| 🔨 **Tweak Development** | Xây dựng các tweak iOS hữu ích với Theos |
+| 📦 **Repo Management** | Quản lý kho Cydia/Sileo tùy chỉnh |
+| 🎬 **Tutorials** | Hướng dẫn jailbreak chi tiết trên YouTube |
+| 💬 **Community** | Hỗ trợ tích cực qua nhóm Telegram |
+| 🔍 **Research** | Khám phá lỗ hổng & exploit iOS mới |
 
 ---
 
@@ -115,7 +117,7 @@ graph LR
       </a>
     </td>
     <td align="center" width="120">
-      <a href="https://github.com/GiangBeoIOS">
+      <a href="https://github.com/giangbeoios">
         <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="48" height="48" alt="GitHub"/><br/>
         <b>GitHub</b>
       </a>
