@@ -35,7 +35,7 @@ let giangBeo = Developer(
 )
 ```
 
-> 💡 Đam mê khám phá toàn bộ tiềm năng của iOS vượt qua giới hạn của Apple. Tôi tạo công cụ jailbreak, phát triển tweak và chia sẻ kiến thức qua YouTube và Telegram.
+> 💡 Đam mê khám phá phát triển tweak và chia sẻ kiến thức qua YouTube và Telegram.
 
 ---
 
@@ -58,7 +58,6 @@ let giangBeo = Developer(
 
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=giangbeoios&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=38BDF8&icon_color=38BDF8&text_color=888888&ring_color=38BDF8" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=giangbeoios&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=38BDF8&text_color=888888" />
 </div>
 
 <div align="center">
